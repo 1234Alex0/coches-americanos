@@ -1,0 +1,342 @@
+/* Reset / Base (basado en tu ejemplo) ------------------------------------ */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Variables: paleta retro americana sugerida (puedes ajustar) */
+:root{
+  --bg: #faf7f2;
+  --paper: #fff7ee;
+  --accent: #b22234;      /* deep red - retro */
+  --accent-dark: #8b1a28;
+  --muted: #6f6f6f;
+  --accent-2: #0b3d91;    /* deep blue */
+  --gold: #f0b84a;
+  --radius: 10px;
+  --container-width: 1100px;
+}
+
+/* Contenedor central */
+.container{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 1.25rem;
+}
+
+/* Site header ------------------------------------------------------------ */
+.site-header{
+  background: linear-gradient(90deg, rgba(11,61,145,0.95), rgba(178,34,52,0.95));
+  color: white;
+  padding: .75rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.site-header__inner{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0 .75rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.brand{
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  text-decoration: none;
+  color: inherit;
+}
+
+.brand__logo{
+  width:48px;
+  height:48px;
+  object-fit:cover;
+  border-radius:8px;
+  background:var(--paper);
+}
+
+.brand__name{
+  font-family: "Merriweather", serif;
+  font-weight:700;
+  letter-spacing: .5px;
+}
+
+/* Nav */
+.nav__list{
+  display:flex;
+  gap: 1rem;
+  list-style:none;
+}
+
+.nav__link{
+  color: white;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.nav__toggle{
+  display:none;
+  background:transparent;
+  border:none;
+  color: white;
+  font-size:1.25rem;
+}
+
+/* HERO ------------------------------------------------------------------ */
+.hero{
+  align-items:center;
+  padding: 2rem 0;
+  background: linear-gradient(180deg, var(--bg), var(--paper));
+  text-align: center;
+}
+
+.hero__content{
+  text-align: center;
+  padding: 20px;
+}
+
+.hero__title{
+  font-family: "Merriweather", serif;
+  font-size: clamp(1.8rem, 3.5vw, 3rem);
+  margin: 1rem;
+}
+
+.hero__subtitle{
+  color: var(--muted);
+  margin-bottom: 1.25rem;
+}
+
+/* BUTTON base (your example adapted) ----------------------------------- */
+.button {
+  padding: .75rem 1.5rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.button--primary{
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.button--secondary{
+  background-color: var(--accent-2);
+  color: #fff;
+}
+
+/* SERVICES --------------------------------------------------------------- */
+.services__grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:1rem;
+  margin-top: 1rem;
+}
+
+.service-card{
+  background: var(--paper);
+  border-radius: var(--radius);
+  padding: 1rem;
+  text-align:center;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+.service-card__img{
+  max-width: 100%;
+}
+
+
+/* PORTFOLIO Grid (responsive CSS Grid) ---------------------------------- */
+.portfolio__grid{
+  display:grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap:1.25rem;
+  margin-top:1rem;
+}
+
+/* PRODUCT CARD (usa tu ejemplo) ----------------------------------------- */
+.product-card{
+  margin: 0;
+  padding: 1rem;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: 0 4px 8px rgba(0,0,0,.12);
+  transition: box-shadow  0.25s ease, transform .15s ease;
+}
+
+.product-card:hover{
+  box-shadow: 0 12px 20px rgba(0,0,0,.18);
+  transform: translateY(-4px);
+}
+
+.product-card__image{
+  width:100%;
+  height:auto;
+  border-radius: 6px;
+  margin-bottom: .75rem;
+}
+
+.product-card__title{
+  font-size: 1.125rem;
+  font-weight:700;
+  margin-bottom: .5rem;
+}
+
+.product-card__description{
+  color: var(--muted);
+  margin-bottom: .75rem;
+}
+
+.product-card__button{
+  padding: .6rem .9rem;
+  font-weight:700;
+  border-radius: 6px;
+  cursor:pointer;
+}
+
+.product-card__button--buy{
+  background: var(--gold);
+  color: #111;
+  border: none;
+}
+
+/* BLOG & CONTACT -------------------------------------------------------- */
+.blog__list{
+  display:flex;
+  flex-direction: column;
+  gap:1rem;
+}
+
+.blog-post{
+  padding: .75rem;
+  border-left: 4px solid var(--accent);
+  background: #fff;
+  border-radius: 6px;
+}
+
+.contact-form{
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 32px auto;
+  padding: 20px;
+  background-color: #9f9f9f;
+  border-radius: 10px;
+  box-shadow: 0 40px 60px rgba(0, 0, 0, 0.1);
+}
+
+.contact-form__group{
+  margin-bottom: 15px;
+}
+
+.contact-form__label{
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.contact-form__input, .contact-form__textarea{
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form__textarea{
+  min-height: 150px;
+}
+
+.contact-form__input:focus,
+.contact-form__textarea:focus{
+  border-color: var(--accent);
+  outline: none;
+}
+
+.contact-form__button{
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* FOOTER --------------------------------------------------------------- */
+.site-footer{
+  padding: 1.25rem 0;
+  background: #111;
+  color: #eee;
+}
+
+.site-footer__inner{
+  display:flex;
+  justify-content: space-between;
+  align-items:center;
+  gap:1rem;
+}
+
+/* Responsividad -------------------------------------------------------- */
+@media (max-width: 1000px){
+  .services__grid{ grid-template-columns: repeat(2, 1fr); }
+  .portfolio__grid{ grid-template-columns: repeat(2, 1fr); }
+  .hero{ grid-template-columns: 1fr; }
+}
+
+@media (max-width: 680px){
+  .nav__list{ display:none; }
+  .nav__toggle{ display:block; }
+  .nav__list.nav__list--open{ display:flex; flex-direction: column; gap:.5rem; background: rgba(0,0,0,0.04); padding: .5rem; position: absolute; right: 1rem; top: 64px; border-radius: 8px; }
+
+  .services__grid{ grid-template-columns: 1fr; }
+  .portfolio__grid{ grid-template-columns: 1fr; }
+  .site-header__inner{ padding: 0 .5rem; }
+  .site-footer__inner{ flex-direction: column; align-items:flex-start; gap:.5rem; }
+}
+
+/* Extras: small utility classes ---------------------------------------- */
+.text-center{ text-align:center; }
+.mt-2{ margin-top: .75rem; }
+.mb-2{ margin-bottom: .75rem; }
+
+/* Errores ejemplo (tu BEM de formulario) */
+.login-form{
+  max-width: 400px;
+  margin: 0 auto 32px auto;
+  padding: 1rem;
+  border: 1px solid #ccc;
+}
+
+.login-form__field{
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.login-form__field--errored{
+  border-color: red;
+}
+
+.login-form__button{
+  background-color: #007bff;
+  color: #fff;
+  padding: .75rem;
+  border: none;
+  cursor: pointer;
+}
+
+.login-form__button--cancelar{
+  background-color: red;
+}

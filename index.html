@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Coches Americanos</title>
+
+  <!-- Google Fonts: Poppins (sans) + Merriweather (serif) -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Normalize (opcional) -->
+  <!-- <link rel="stylesheet" href="css/normalize.css"> -->
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="#" class="brand">
+        <img src="img/AmericanFlag.png" alt="Bandera Americana" class="brand__logo">
+        <span class="brand__name">American Classics</span>
+      </a>
+
+      <nav class="nav">
+        <button class="nav__toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+        <ul class="nav__list" id="main-nav">
+          <li class="nav__item"><a class="nav__link" href="#inicio">Inicio</a></li>
+          <li class="nav__item"><a class="nav__link" href="#sobre">Sobre</a></li>
+          <li class="nav__item"><a class="nav__link" href="#servicios">Servicios</a></li>
+          <li class="nav__item"><a class="nav__link" href="#portfolio">Portfolio</a></li>
+          <li class="nav__item"><a class="nav__link" href="#blog">Blog</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero__content">
+        <h1 class="hero__title">Coches Americanos Clásicos</h1>
+        <p class="hero__subtitle">Restauración · Portfolio · Historia</p>
+        <a href="#portfolio" class="button button--primary hero__cta">Ver Portfolio</a>
+      </div>
+      
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="about">
+      <div class="container about__inner">
+        <h2 class="about__title">Sobre Nosotros</h2>
+        <p class="about__text">Apasionados por los muscle cars americanos. Restauramos, fotografiamos y contamos historias.</p>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="services">
+      <div class="container services__inner">
+        <h2 class="services__title">Servicios</h2>
+        <div class="services__grid">
+          <article class="service-card">
+            <img class="service-card__img" src="img/restauracion.jpg" alt="">
+            <h3 class="service-card__title">Restauración</h3>
+            <p class="service-card__desc">Recuperamos la esencia de cada vehículo.</p>
+            <button class="button button--secondary service-card__button">Más info</button>
+          </article>
+
+          <article class="service-card">
+            <img class="service-card__img" src="img/fotovintage.jpg" alt="Coche antiguo fotografia">
+            <h3 class="service-card__title">Fotografía</h3>
+            <p class="service-card__desc">Reportajes para mostrar tu clásico con estilo.</p>
+            <button class="button button--secondary service-card__button">Reservar</button>
+          </article>
+
+          <article class="service-card">
+            <img class="service-card__img" src="img/ventacoches.jpg" alt="">
+            <h3 class="service-card__title">Venta y Clasificados</h3>
+            <p class="service-card__desc">Conectamos amantes del motor con vehículos únicos.</p>
+            <button class="button button--secondary service-card__button">Ver</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO / GALERÍA -->
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2 class="portfolio__title">Portfolio / Galería</h2>
+
+        <!-- Grid responsive: CSS Grid -->
+        <div class="portfolio__grid">
+          <!-- Repite estas tarjetas -->
+          <article class="product-card portfolio__item">
+            <img class="product-card__image" src="img/ford-mustang-1967.jpg" alt="Car 1">
+            <h3 class="product-card__title">Ford Mustang 1967</h3>
+            <p class="product-card__description">Restaurado, motor V8, color oliva.</p>
+            <button class="product-card__button product-card__button--buy">Ver detalle</button>
+          </article>
+
+          <article class="product-card portfolio__item">
+            <img class="product-card__image" src="img/Chevrolet Camaro 1969.jpg" alt="Car 2">
+            <h3 class="product-card__title">Chevrolet Camaro 1969</h3>
+            <p class="product-card__description">Motor 350, interiores originales.</p>
+            <button class="product-card__button product-card__button--buy">Ver detalle</button>
+          </article>
+
+          <article class="product-card portfolio__item">
+            <img class="product-card__image" src="img/Dodge Charger 1970.jpg" alt="Car 3">
+            <h3 class="product-card__title">Dodge Charger 1970</h3>
+            <p class="product-card__description">Muscle car puro, restauración completa.</p>
+            <button class="product-card__button product-card__button--buy">Ver detalle</button>
+          </article>
+          <article class="product-card portfolio__item">
+            <img class="product-card__image" src="img/Ford Mustang Shelby GT500.webp" alt="Car 4">
+            <h3 class="product-card__title">Ford Mustang Shelby GT500</h3>
+            <p class="product-card__description">Restaurado, motor V8, color cherry.</p>
+            <button class="product-card__button product-card__button--buy">Ver detalle</button>
+          </article>
+
+          <article class="product-card portfolio__item">
+            <img class="product-card__image" src="img/Chevrolet 1967.jpg" alt="Car 5">
+            <h3 class="product-card__title">Chevrolet Camaro 1967</h3>
+            <p class="product-card__description">Motor 350, interiores originales.</p>
+            <button class="product-card__button product-card__button--buy">Ver detalle</button>
+          </article>
+
+          <article class="product-card portfolio__item">
+            <img class="product-card__image" src="img/Dodge 1966.jpg" alt="Car 6">
+            <h3 class="product-card__title">Dodge Charger 1966</h3>
+            <p class="product-card__description">Muscle car puro, restauración completa.</p>
+            <button class="product-card__button product-card__button--buy">Ver detalle</button>
+          </article>
+          <article class="product-card portfolio__item">
+            <img class="product-card__image" src="img/mustang cobra.jpg" alt="Car 7">
+            <h3 class="product-card__title">Ford Mustang Cobra 1968</h3>
+            <p class="product-card__description">Restaurado, motor V8, color azul marino.</p>
+            <button class="product-card__button product-card__button--buy">Ver detalle</button>
+          </article>
+
+          <article class="product-card portfolio__item">
+            <img class="product-card__image" src="img/1978-chevrolet-camaro.jpg" alt="Car 8">
+            <h3 class="product-card__title">Chevrolet Camaro 1978</h3>
+            <p class="product-card__description">Motor 350, interiores originales.</p>
+            <button class="product-card__button product-card__button--buy">Ver detalle</button>
+          </article>
+
+          <article class="product-card portfolio__item">
+            <img class="product-card__image" src="img/supercharged dodge 1969.jpg" alt="Car 9">
+            <h3 class="product-card__title">Dodge Charger 1969 Supercharged</h3>
+            <p class="product-card__description">Muscle car puro, restauración completa.</p>
+            <button class="product-card__button product-card__button--buy">Ver detalle</button>
+          </article>
+
+          <!-- Añade más items según necesites -->
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG -->
+    <section id="blog" class="blog">
+      <div class="container">
+        <h2 class="blog__title">Blog</h2>
+        <div class="blog__list">
+          <article class="blog-post">
+            <h3 class="blog-post__title">Historia del Mustang</h3>
+            <p class="blog-post__excerpt">Breve introducción sobre su evolución...</p>
+            <a class="blog-post__link" href="#">Leer más</a>
+          </article>
+          <article class="blog-post">
+            <h3 class="blog-post__title">Consejos de restauración</h3>
+            <p class="blog-post__excerpt">Materiales, fuentes y presupuesto...</p>
+            <a class="blog-post__link" href="#">Leer más</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="contact">
+      <div class="container">
+        <h2 class="contact__title">Contacto</h2>
+        <form class="contact-form" action="#" method="post" novalidate>
+          <div class="contact-form__group">
+            <label class="contact-form__label" for="name">Nombre</label>
+            <input class="contact-form__input" id="name" name="name" type="text" required>
+          </div>
+
+          <div class="contact-form__group">
+            <label class="contact-form__label" for="email">Email</label>
+            <input class="contact-form__input" id="email" name="email" type="email" required>
+          </div>
+
+          <div class="contact-form__group">
+            <label class="contact-form__label" for="message">Mensaje</label>
+            <textarea class="contact-form__textarea" id="message" name="message" required></textarea>
+          </div>
+
+          <button class="contact-form__button" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">© American Classics. Todos los derechos reservados.</p>
+      <nav class="site-footer__nav">
+        <a href="#">Política de privacidad</a> · <a href="#">Aviso legal</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
